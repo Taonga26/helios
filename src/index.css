@@ -1,0 +1,24 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --font-sans: "DM Sans", sans-serif;
+    --font-serif: "Playfair Display", serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #f4f2ed;
+    color: #171714;
+    font-family: "DM Sans", sans-serif;
+}
+
+::selection {
+    background: #171714;
+    color: #f4f2ed;
+}
