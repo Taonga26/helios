@@ -2,7 +2,7 @@
   "name": "helios",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://Taonga26.github.io/helios",
+  "homepage": "https://taonga26.github.io/helios",
   "type": "module",
   "scripts": {
     "dev": "vite",
